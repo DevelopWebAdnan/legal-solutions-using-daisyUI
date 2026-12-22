@@ -12,6 +12,10 @@
     <!-- daisyUI CDN -->
      <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+     <!-- fontawesome -->
+      <script src="https://kit.fontawesome.com/5b8652802a.js" crossorigin="anonymous"></script>
+
     <style>
         .eb-garamond-normal {
             font-family: "EB Garamond", serif;
@@ -34,55 +38,41 @@
     </style>
 </head>
 <body class="poppins-regular">
-    <header class="container mx-auto mt-7 mb-28">
-        <nav class="navbar bg-base-100 shadow-sm mb-7">
+    <header class="max-w-6xl mx-auto mt-7 mb-14 md:mb-20 lg:mb-28">
+        <nav class="navbar bg-base-100 mb-7">
             <div class="navbar-start">
                 <div class="dropdown">
-                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                    <div role="button" class="btn btn-ghost lg:hidden">
                         <svg aria-label="Menu" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
                     </div>
                     <ul
                     tabindex="-1"
                     class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
                     <li><a>Home</a></li>
-                    <li>
+                    <li><a>Services</a></li>
+                    <li><a>Cases</a></li>
+                    <li><a>Blog</a></li>
+                    <li><a>Contact Us</a></li>
+                    <!-- <li>
                         <a>Services</a>
                         <ul class="p-2">
                             <li><a>Service 1</a></li>
                             <li><a>Service 2</a></li>
                         </ul>
                     </li>
-                    <li>
-                        <a>Cases</a>
-                        <ul class="p-2">
-                            <li><a>All cases</a></li>
-                            <li><a>Solved cases</a></li>
-                            <li><a>Unsolved cases</a></li>
-                        </ul>
-                    </li>
-                    <li>
-                        <a>Blog</a>
-                        <ul class="p-2">
-                            <li><a>All blogs</a></li>
-                            <li><a>News blogs</a></li>
-                            <li><a>Case blogs</a></li>
-                        </ul>
-                    </li>
-                    <li>
-                        <a>Contact Us</a>
-                        <ul class="p-2">
-                            <li><a>All contacts</a></li>
-                            <li><a>Electronics medium</a></li>
-                        </ul>
-                    </li>
+                    -->
                     </ul>
                 </div>
                 <a href=""><img src="images/logo2.png" alt="logo2" width="159" height="46"></a>
             </div>
             <div class="navbar-center hidden lg:flex">
-            <ul class="menu menu-horizontal px-1">
+                <ul class="menu menu-horizontal p-1">
                 <li><a>Home</a></li>
-                <li>
+                <li><a>Services<i class="fa-solid fa-angle-right"></i></a></li>
+                <li><a>Cases<i class="fa-solid fa-angle-right"></i></a></li>
+                <li><a>Blog <i class="fa-solid fa-angle-right"></i></a></li>
+                <li><a>Contact Us <i class="fa-solid fa-angle-right"></i></a></li>
+                <!-- <li>
                     <details>
                         <summary>Services</summary>
                         <ul class="p-2 bg-base-100 w-40 z-1">
@@ -90,36 +80,7 @@
                             <li><a>Service 2</a></li>
                         </ul>
                     </details>
-                </li>
-                <li>
-                    <details>
-                        <summary>Cases</summary>
-                        <ul class="p-2 bg-base-100 w-40 z-1">
-                            <li><a>All cases</a></li>
-                            <li><a>Solved cases</a></li>
-                            <li><a>Unsolved cases</a></li>
-                        </ul>
-                    </details>
-                </li>
-                <li>
-                    <details>
-                        <summary>Blog</summary>
-                        <ul class="p-2 bg-base-100 w-40 z-1">
-                            <li><a>All blogs</a></li>
-                            <li><a>News blogs</a></li>
-                            <li><a>Case blogs</a></li>
-                        </ul>
-                    </details>
-                </li>
-                <li>
-                    <details>
-                        <summary>Contact Us</summary>
-                        <ul class="p-2 bg-base-100 w-40 z-1">
-                            <li><a>All contacts</a></li>
-                            <li><a>Electronics medium</a></li>
-                        </ul>
-                    </details>
-                </li>
+                 -->
             </ul>
             </div>
             <div class="navbar-end">
@@ -146,7 +107,111 @@
             </div>
         </section>
     </header>
-    <main></main>
-    <footer></footer>
+    <main class="max-w-6xl mx-auto mb-14 md:mb-20 lg:mb-28 p-4">
+        <!-- Legal Practice Area section -->
+         <section class="text-center mb-14 md:mb-20 lg:mb-28">
+            <h2 class="mb-6 text-2xl md:text-3xl lg:text-4xl font-extrabold eb-garamond-normal text-[#414040]">The Legal Practice Area</h2>
+            <p class="mb-6 md:mb-16 leading-6 text-[#707070]">We deliver comprehensive services across <strong>nine (9)</strong> practice areas as below.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-center">
+                <!-- Card 1 -->
+                 <div class="card bg-base-100 rounded-none border-r-[#E7E7E7] border-b-[#E7E7E7] py-7 md:py-11 lg:py-14 px-8 md:px-12 lg:px-16">
+                    <figure>
+                        <img
+                        src="images/business.png"
+                        alt="business"
+                        class="rounded-xl" width="72" height="73" />
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-3xl font-extrabold eb-garamond-normal text-[#414040] mb-4">Business Law</h2>
+                        <p class="leading-6 text-[#707070] mb-6">We are a full-service law firm for all trade-related matters. The firm provides all sorts of support to the business community over several commercial issues including international trade, supply of commodities, industry-specific transactions, agency, franchise, etc.</p>
+                        <div class="card-actions">
+                            <a href=""><img src="images/Frame.png" alt="Frame" width="40" height="41"></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                 <div class="card bg-base-100 bg-linear-to-b from-[#F3F3F3] to-[#F3F3F3] rounded-none border-[#E7E7E7] py-7 md:py-11 lg:py-14 px-8 md:px-12 lg:px-16">
+                    <figure>
+                        <img
+                        src="images/criminal.png"
+                        alt="criminal"
+                        class="rounded-xl" width="63" height="73" />
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-3xl font-extrabold eb-garamond-normal text-[#414040] mb-4">Criminal Law</h2>
+                        <p class="leading-6 text-[#707070] mb-6">Justice has a strong team of professionals with expertise in analyzing and prosecuting and defending critical and complex crimes and loss & damages arising from negligence/recklessness.</p>
+                        <div class="card-actions">
+                            <a href=""><img src="images/Frame.png" alt="Frame" width="40" height="41"></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                 <div class="card bg-base-100 rounded-none border-l-[#E7E7E7] border-b-[#E7E7E7] py-7 md:py-11 lg:py-14 px-8 md:px-12 lg:px-16">
+                    <figure>
+                        <img
+                        src="images/child.png"
+                        alt="child"
+                        class="rounded-xl" width="74" height="73" />
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-3xl font-extrabold eb-garamond-normal text-[#414040] mb-4">Child Support</h2>
+                        <p class="leading-6 text-[#707070] mb-6">Justice's dispute resolution department also handles cases arising from embezzlement and defamation.</p>
+                        <div class="card-actions">
+                            <a href=""><img src="images/Frame.png" alt="Frame" width="40" height="41"></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                 <div class="card bg-base-100 rounded-none border-t-[#E7E7E7] border-r-[#E7E7E7] py-7 md:py-11 lg:py-14 px-8 md:px-12 lg:px-16">
+                    <figure>
+                        <img
+                        src="images/education.png"
+                        alt="education"
+                        class="rounded-xl" width="63" height="73" />
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-3xl font-extrabold eb-garamond-normal text-[#414040] mb-4">Education Law</h2>
+                        <p class="leading-6 text-[#707070] mb-6">Justice, from its very inception, has been helping aggrieved clients through Judicial Review and Writs to address procedural and fundamental rights violations involving government, statutory bodies, tribunals and other public authorities.</p>
+                        <div class="card-actions">
+                            <a href=""><img src="images/Frame.png" alt="Frame" width="40" height="41"></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                 <div class="card bg-base-100 rounded-none border-t-[#E7E7E7] border-x-[#E7E7E7] py-7 md:py-11 lg:py-14 px-8 md:px-12 lg:px-16">
+                    <figure>
+                        <img
+                        src="images/divorce.png"
+                        alt="divorce"
+                        class="rounded-xl" width="90" height="72" />
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-3xl font-extrabold eb-garamond-normal text-[#414040] mb-4">Divorce Law</h2>
+                        <p class="leading-6 text-[#707070] mb-6">Justice is one of the pioneers and one of the torch bearers of Bangladesh's institutional local arbitration and mediation.</p>
+                        <div class="card-actions">
+                            <a href=""><img src="images/Frame.png" alt="Frame" width="40" height="41"></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                 <div class="card bg-base-100 rounded-none border-t-[#E7E7E7] border-l-[#E7E7E7] py-7 md:py-11 lg:py-14 px-8 md:px-12 lg:px-16">
+                    <figure>
+                        <img
+                        src="images/tax.png"
+                        alt="tax"
+                        class="rounded-xl" width="70" height="73" />
+                    </figure>
+                    <div class="card-body items-center text-center">
+                        <h2 class="card-title text-3xl font-extrabold eb-garamond-normal text-[#414040] mb-4">Tax Law</h2>
+                        <p class="leading-6 text-[#707070] mb-6">Justice has a long-standing practice in assisting clients in taxation matters. We have a team of lawyer and consultants with specialized knowledge and significant experience on taxation matters.</p>
+                        <div class="card-actions">
+                            <a href=""><img src="images/Frame.png" alt="Frame" width="40" height="41"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </section>
+    </main>
+    <footer>Justice, as one of the leading law firms, has been advising clients on complex commercial transactions, international trade, and local commercial matters for nearly a decade.</footer>
 </body>
 </html>
