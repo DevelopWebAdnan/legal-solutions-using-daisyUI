@@ -34,6 +34,7 @@
     <style type="text/tailwindcss">
       @theme {
         --color-legal-primary: #B68C5A;
+        --color-legal-primary-bg: #F3F3F3;
       }
     </style>
 </head>
@@ -110,16 +111,17 @@
     <main class="max-w-6xl mx-auto mb-14 md:mb-20 lg:mb-28 p-4">
         <!-- Legal Practice Area section -->
          <section class="text-center mb-14 md:mb-20 lg:mb-28">
-            <h2 class="mb-6 text-4xl font-extrabold eb-garamond-normal text-[#414040]">The Legal Practice Area</h2>
-            <p class="mb-6 md:mb-16 leading-6 text-[#707070]">We deliver comprehensive services across <strong>nine (9)</strong> practice areas as below.</p>
+            <div class="mb-6 md:mb-16 md:w-xl lg:w-2xl mx-auto">
+                <h2 class="mb-6 text-4xl font-extrabold eb-garamond-normal text-[#414040]">The Legal Practice Area</h2>
+                <p class="leading-6 text-[#707070]">We deliver comprehensive services across <strong>nine (9)</strong> practice areas as below.</p>
+            </div>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-center">
                 <!-- Card 1 -->
-                 <div class="card bg-base-100 rounded-none border-r border-r-[#E7E7E7] py-7 md:py-11 lg:py-14 px-8 md:px-12 lg:px-16">
+                 <div class="card bg-base-100 rounded-none border-r border-r-[#E7E7E7] pt-7 md:pt-11 lg:pt-14 md:pb-4 lg:pb-8 px-2 md:px-6 lg:px-10">
                     <figure>
                         <img
                         src="images/business.png"
-                        alt="business"
-                        class="rounded-xl" width="72" height="73" />
+                        alt="business" width="72" height="73" />
                     </figure>
                     <div class="card-body items-center text-center">
                         <h2 class="card-title text-3xl font-extrabold eb-garamond-normal text-[#414040] mb-4">Business Law</h2>
@@ -130,12 +132,11 @@
                     </div>
                 </div>
                 <!-- Card 2 -->
-                 <div class="card bg-base-100 bg-linear-to-b from-[#F3F3F3] to-[#F3F3F3] rounded-none border-t border-t-[#E7E7E7] py-7 md:py-11 lg:py-14 px-8 md:px-12 lg:px-16">
+                 <div class="card bg-linear-to-b from-legal-primary-bg/100 to-legal-primary-bg/0 rounded-none border-t border-t-[#E7E7E7] pt-7 md:pt-11 lg:pt-14 md:pb-4 lg:pb-8 px-2 md:px-6 lg:px-10">
                     <figure>
                         <img
                         src="images/criminal.png"
-                        alt="criminal"
-                        class="rounded-xl" width="63" height="73" />
+                        alt="criminal" width="63" height="73" />
                     </figure>
                     <div class="card-body items-center text-center">
                         <h2 class="card-title text-3xl font-extrabold eb-garamond-normal text-[#414040] mb-4">Criminal Law</h2>
@@ -146,12 +147,11 @@
                     </div>
                 </div>
                 <!-- Card 3 -->
-                 <div class="card bg-base-100 rounded-none border-l border-l-[#E7E7E7] py-7 md:py-11 lg:py-14 px-8 md:px-12 lg:px-16">
+                 <div class="card bg-base-100 rounded-none border-l border-l-[#E7E7E7] pt-7 md:pt-11 lg:pt-14 md:pb-4 lg:pb-8 px-2 md:px-6 lg:px-10">
                     <figure>
                         <img
                         src="images/child.png"
-                        alt="child"
-                        class="rounded-xl" width="74" height="73" />
+                        alt="child" width="74" height="73" />
                     </figure>
                     <div class="card-body items-center text-center">
                         <h2 class="card-title text-3xl font-extrabold eb-garamond-normal text-[#414040] mb-4">Child Support</h2>
@@ -162,12 +162,11 @@
                     </div>
                 </div>
                 <!-- Card 4 -->
-                 <div class="card bg-base-100 rounded-none border-t border-t-[#E7E7E7] border-r border-r-[#E7E7E7] py-7 md:py-11 lg:py-14 px-8 md:px-12 lg:px-16">
+                 <div class="card bg-base-100 rounded-none border-t border-t-[#E7E7E7] border-r border-r-[#E7E7E7] pt-7 md:pt-11 lg:pt-14 md:pb-4 lg:pb-8 px-2 md:px-6 lg:px-10">
                     <figure>
                         <img
                         src="images/education.png"
-                        alt="education"
-                        class="rounded-xl" width="63" height="73" />
+                        alt="education" width="63" height="73" />
                     </figure>
                     <div class="card-body items-center text-center">
                         <h2 class="card-title text-3xl font-extrabold eb-garamond-normal text-[#414040] mb-4">Education Law</h2>
@@ -178,12 +177,11 @@
                     </div>
                 </div>
                 <!-- Card 5 -->
-                 <div class="card bg-base-100 rounded-none border-t border-t-[#E7E7E7] py-7 md:py-11 lg:py-14 px-8 md:px-12 lg:px-16">
+                 <div class="card bg-base-100 rounded-none border-t border-t-[#E7E7E7] pt-7 md:pt-11 lg:pt-14 md:pb-4 lg:pb-8 px-2 md:px-6 lg:px-10">
                     <figure>
                         <img
                         src="images/divorce.png"
-                        alt="divorce"
-                        class="rounded-xl" width="90" height="72" />
+                        alt="divorce" width="90" height="72" />
                     </figure>
                     <div class="card-body items-center text-center">
                         <h2 class="card-title text-3xl font-extrabold eb-garamond-normal text-[#414040] mb-4">Divorce Law</h2>
@@ -194,12 +192,11 @@
                     </div>
                 </div>
                 <!-- Card 6 -->
-                 <div class="card bg-base-100 rounded-none border-t border-t-[#E7E7E7] border-l border-l-[#E7E7E7] py-7 md:py-11 lg:py-14 px-8 md:px-12 lg:px-16">
+                 <div class="card bg-base-100 rounded-none border-t border-t-[#E7E7E7] border-l border-l-[#E7E7E7] pt-7 md:pt-11 lg:pt-14 md:pb-4 lg:pb-8 px-2 md:px-6 lg:px-10">
                     <figure>
                         <img
                         src="images/tax.png"
-                        alt="tax"
-                        class="rounded-xl" width="70" height="73" />
+                        alt="tax" width="70" height="73" />
                     </figure>
                     <div class="card-body items-center text-center">
                         <h2 class="card-title text-3xl font-extrabold eb-garamond-normal text-[#414040] mb-4">Tax Law</h2>
@@ -213,8 +210,10 @@
          </section>
          <!-- What Our Client Say section -->
           <section class="text-center mb-14 md:mb-20 lg:mb-28">
-            <h2 class="mb-6 text-4xl font-extrabold eb-garamond-normal text-[#414040]">What Our Client Say</h2>
-            <p class="mb-6 md:mb-16 leading-6 text-[#707070]">Justice, as one of the leading law firms, has been advising clients on complex commercial transactions, international trade, and local commercial matters for nearly a decade.</p>
+            <div class="mb-6 md:mb-16 md:w-xl lg:w-2xl mx-auto">
+                <h2 class="mb-6 text-4xl font-extrabold eb-garamond-normal text-[#414040]">What Our Client Say</h2>
+                <p class="leading-6 text-[#707070]">Justice, as one of the leading law firms, has been advising clients on complex commercial transactions, international trade, and local commercial matters for nearly a decade.</p>
+            </div>
             <div>
                 <div class="carousel w-full">
                     <!-- Slide 1 -->
@@ -230,7 +229,7 @@
                                 </div>
                                 <h3 class="mb-1 text-2xl font-extrabold eb-garamond-normal">Awlad Hossain</h3>
                                 <p class="mb-8 leading-6">UX Designer</p>
-                                <p class="mb-10 leading-6 text-[#F3F3F3]">Justice provided outstanding legal support for my business. Their expertise in corporate law saved us from a major legal issue. Highly professional and trustworthy!</p>
+                                <p class="mb-10 leading-6 text-legal-primary-bg">Justice provided outstanding legal support for my business. Their expertise in corporate law saved us from a major legal issue. Highly professional and trustworthy!</p>
                                 <div class="flex w-full justify-center gap-1 py-2">
                                     <a href="#slide1" class="btn w-10 h-1 bg-[#707070] border-none"></a>
                                     <a href="#slide2" class="btn w-10 h-1 bg-white border-none"></a>
@@ -259,7 +258,7 @@
                                 </div>
                                 <h3 class="mb-1 text-2xl font-extrabold eb-garamond-normal">Sharmin Akter</h3>
                                 <p class="mb-8 leading-6">a client</p>
-                                <p class="mb-10 leading-6 text-[#F3F3F3]">I was facing a complex property dispute and Justice handled it with precision. Their dedication and legal knowledge gave me peace of mind.</p>
+                                <p class="mb-10 leading-6 text-legal-primary-bg">I was facing a complex property dispute and Justice handled it with precision. Their dedication and legal knowledge gave me peace of mind.</p>
                                 <div class="flex w-full justify-center gap-1 py-2">
                                     <a href="#slide1" class="btn w-10 h-1 bg-[#707070] border-none"></a>
                                     <a href="#slide2" class="btn w-10 h-1 bg-white border-none"></a>
@@ -287,7 +286,7 @@
                                 </div>
                                 <h3 class="mb-1 text-2xl font-extrabold eb-garamond-normal">Rakibul Islam</h3>
                                 <p class="mb-8 leading-6">another client</p>
-                                <p class="mb-10 leading-6 text-[#F3F3F3]">Mr. Ahsanul Karim and his team at Justice are simply the best. They guided me through a challenging litigation case with confidence and expertise.</p>
+                                <p class="mb-10 leading-6 text-legal-primary-bg">Mr. Ahsanul Karim and his team at Justice are simply the best. They guided me through a challenging litigation case with confidence and expertise.</p>
                                 <div class="flex w-full justify-center gap-1 py-2">
                                     <a href="#slide1" class="btn w-10 h-1 bg-[#707070] border-none"></a>
                                     <a href="#slide2" class="btn w-10 h-1 bg-white border-none"></a>
@@ -305,43 +304,37 @@
           </section>
           <!-- FAAQ section -->
            <section class="mb-14 md:mb-20 lg:mb-28">
-            <h2 class="text-center mb-6 text-4xl font-extrabold eb-garamond-normal text-[#414040]">Frequently Asked Any Questions</h2>
-            <p class="text-center mb-6 md:mb-16 leading-6 text-[#707070]">Common Questions</p>
+            <div class="text-center mb-6 md:w-xl lg:w-2xl mx-auto">
+                <h2 class="text-center mb-6 text-4xl font-extrabold eb-garamond-normal text-[#414040]">Frequently Asked Any Questions</h2>
+                <p class="md:mb-16 leading-6 text-[#707070]">Common Questions</p>
+            </div>
             <div class="flex flex-col lg:flex-row gap-7 items-center">
                 <div class="md:w-3/4 lg:w-1/2">
                 <!-- Q/A 1 -->
-                    <div class="collapse collapse-plus bg-[#F3F3F3] mb-4 md:mb-7">
+                    <div class="collapse collapse-plus bg-legal-primary-bg mb-4 md:mb-7">
                         <input type="radio" name="my-accordion-3" checked="checked" />
                         <div class="collapse-title font-extrabold eb-garamond-normal text-[#414040] text-2xl">1. How to contact us?</div>
                         <div class="collapse-content text-sm leading-6 text-[#707070]">
-                            <p>email: <strong>info@justicebd.com</strong></p>
+                            <p>email: <strong>info@gmail.com</strong></p>
                             <p>fb: Justice Ltd.</p>
                             <p>Linkedin: Justice Ltd.</p>
                             <ul>
-                                <li>Call: +8801234567890</li>
-                                <li class="ml-8">+8801234567890</li>
+                                <li>Call: +8801750000000</li>
+                                <li class="ml-8">+8801750000000</li>
                             </ul>
                         </div>
                     </div>
                 <!-- Q/A 2 -->
-                    <div class="collapse collapse-plus bg-[#F3F3F3] mb-4 md:mb-7">
+                    <div class="collapse collapse-plus bg-legal-primary-bg mb-4 md:mb-7">
                         <input type="radio" name="my-accordion-3" />
                         <div class="collapse-title font-extrabold eb-garamond-normal text-[#414040] text-2xl">2. Where are you located?</div>
                         <div class="collapse-content text-sm leading-6 text-[#707070]">
                             <h5 class="font-bold">Principal Office: </h5>
-                            <p>Aziz Co-operative Complex</p>
-                            <p class="mb-6">Bijaynagar, Dhaka-1000</p>
-                            <h5 class="font-bold">Dhanmondi Branch: </h5>
-                            <p class="mb-6">House-23, Road-23, Dhanmondi, Dhaka-1205</p>
-                            <h5 class="font-bold">Supreme Court Chamber: </h5>
-                            <p>Room-23, Supreme Court Bar Association Building</p>
-                            <p class="mb-6">Supreme Court of Bangladesh, Dhaka</p>
-                            <h5 class="font-bold">Judge Court Chamber: </h5>
-                            <p>Aziz Co-operative Complex, Street-23, Kotwali, Dhaka-1000</p>
+                            <p>A108 Adam Street, New York, NY 535022</p>
                         </div>
                     </div>
                 <!-- Q/A 3 -->
-                    <div class="collapse collapse-plus bg-[#F3F3F3] mb-4 md:mb-7">
+                    <div class="collapse collapse-plus bg-legal-primary-bg mb-4 md:mb-7">
                         <input type="radio" name="my-accordion-3" />
                         <div class="collapse-title font-extrabold eb-garamond-normal text-[#414040] text-2xl">3. What is the scope of your availability?</div>
                         <div class="collapse-content text-sm leading-6 text-[#707070]">
@@ -349,11 +342,11 @@
                         </div>
                     </div>
                 <!-- Q/A 4 -->
-                    <div class="collapse collapse-plus bg-[#F3F3F3]">
+                    <div class="collapse collapse-plus bg-legal-primary-bg">
                         <input type="radio" name="my-accordion-3" />
                         <div class="collapse-title font-extrabold eb-garamond-normal text-[#414040] text-2xl">4. How do I schedule a legal consultation?</div>
                         <div class="collapse-content text-sm leading-6 text-[#707070]">
-                            <p>You can schedule a consultation directly through our website by clicking on the Free Consultation button or calling +8801234567890.</p>
+                            <p>You can schedule a consultation directly through our website by clicking on the Free Consultation button or calling +8801750000000.</p>
                         </div>
                     </div>
                 </div>
@@ -361,6 +354,85 @@
                     <img src="images/faq.png" alt="faq" width="570" height="574">
                 </div>
             </div>
+           </section>
+          <!-- Contact Us section -->
+           <section>
+            <div class="text-center mb-6 md:w-xl lg:w-2xl mx-auto">
+                <h2 class="mb-6 text-4xl font-extrabold eb-garamond-normal text-[#414040]">Contact With Us</h2>
+                <p class="md:mb-16 leading-6 text-[#707070]">If you have not found an answer to your question call us directly or write at WhatsApp. We try to answer within half-an-hour during office hours.</p>
+            </div>
+                <div class="hero-content flex-col lg:flex-row gap-3.5 max-w-none p-0">
+                    <div class="grid grid-cols-1 md:grid-cols-2 md:w-3/4 lg:w-1/2">
+                        <!-- Card 1 -->
+                         <div class="card bg-legal-primary-bg rounded-none border-r border-r-[#CFCFCF] pt-8 md:pt-12 lg:pt-16 pb-2 md:pb-6 lg:pb-10 px-1 md:px-5 lg:px-9">
+                            <figure>
+                                <img
+                                src="images/location.png"
+                                alt="location" width="40" height="40" />
+                            </figure>
+                            <div class="card-body items-center text-center">
+                                <h2 class="card-title text-2xl font-extrabold eb-garamond-normal text-[#414040] mb-2">Address</h2>
+                                <p class="leading-6 text-[#707070]">A108 Adam Street, New York, NY 535022</p>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                         <div class="card bg-legal-primary-bg rounded-none border-b border-b-[#CFCFCF] pt-8 md:pt-12 lg:pt-16 pb-2 md:pb-6 lg:pb-10 px-1 md:px-5 lg:px-9">
+                            <figure>
+                                <img
+                                src="images/call.png"
+                                alt="call" width="40" height="40" />
+                            </figure>
+                            <div class="card-body items-center text-center">
+                                <h2 class="card-title text-2xl font-extrabold eb-garamond-normal text-[#414040] mb-2">Call Us</h2>
+                                <p class="leading-6 text-[#707070]">+8801750000000</p>
+                                <p class="leading-6 text-[#707070]">+8801750000000</p>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                         <div class="card bg-legal-primary-bg rounded-none border-t border-t-[#CFCFCF] pt-8 md:pt-12 lg:pt-16 pb-2 md:pb-6 lg:pb-10 px-1 md:px-5 lg:px-9">
+                            <figure>
+                                <img
+                                src="images/email.png"
+                                alt="email" width="40" height="40" />
+                            </figure>
+                            <div class="card-body items-center text-center">
+                                <h2 class="card-title text-2xl font-extrabold eb-garamond-normal text-[#414040] mb-2">Email Us</h2>
+                                <p class="leading-6 text-[#707070]">info@gmail.com</p>
+                                <p class="leading-6 text-[#707070]">info@gmail.com</p>
+                            </div>
+                        </div>
+                        <!-- Card 4 -->
+                         <div class="card bg-legal-primary-bg rounded-none border-l border-l-[#CFCFCF] pt-8 md:pt-12 lg:pt-16 pb-2 md:pb-6 lg:pb-10 px-1 md:px-5 lg:px-9">
+                            <figure>
+                                <img
+                                src="images/time.png"
+                                alt="time" width="40" height="40" />
+                            </figure>
+                            <div class="card-body items-center text-center">
+                                <h2 class="card-title text-2xl font-extrabold eb-garamond-normal text-[#414040] mb-2">Working Hours</h2>
+                                <p class="leading-6 text-[#707070]">Mon-Fri: 9AM to 5PM</p>
+                                <p class="leading-6 text-[#707070]">Sunday: 9AM to 1PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-3/4 lg:w-1/2">
+                        <div class="card bg-base-100 w-full shrink-0">
+                          <div class="card-body">
+                            <fieldset class="fieldset space-y-7">
+                              <!-- <label class="label">Name</label> -->
+                              <input type="text" class="input w-auto p-6 bg-legal-primary-bg h-16 border-none" placeholder="Your Name" />
+                              <!-- <label class="label">Email</label> -->
+                              <input type="email" class="input w-auto p-6 bg-legal-primary-bg h-16 border-none" placeholder="Your Email" />
+                              <!-- <label class="label">Subject</label> -->
+                              <input type="text" class="input w-full p-6 bg-legal-primary-bg h-16 border-none" placeholder="Subject" />
+                              <!-- <div><a class="link link-hover">Forgot password?</a></div> -->
+                               <textarea class="textarea w-auto p-6 bg-legal-primary-bg h-40 border-none" placeholder="Your Message"></textarea>
+                              <button class="btn bg-legal-primary text-white p-5 h-16 text-xl">Login</button>
+                            </fieldset>
+                          </div>
+                        </div>
+                    </div>
+                </div>
            </section>
     </main>
     <footer></footer>
